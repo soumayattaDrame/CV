@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link rel="stylesheet" href="../css/mon cv.css">
+    
+</head>
+<body>
+  
+    <div class="page">
+        <div class="infophoto">
+            <div class="infos">
+                <p><strong>Soumayatta Drame</strong><br>
+                  Etudiante</p>
+                  <p>telephone:
+                     <a href="https://wa.me/221771448173" target="_blank">Mon numero</a></p>
+                   <p>Email: <a href="mailto:soumayatta.drame@univ-thies.sn" >soumayatta.drame@univ-thies.sn</a> <br>
+                  </p>  
+
+            </div>
+            <div>
+                 <img  class="photo" src="../image/ma photo.jpg" alt="Photo CV"  width="200px" height="150px">
+            </div>
+        </div>
+        <div class="section">
+            <h2>Formation</h2>
+                <div>
+                <p>2023-2025 </p>
+                <p><span class="titre">Licence en informatique</span> <br>
+                 Programme en C ,Reseaux informatique,Bases de donnees,Developpement web</p> 
+                 </div>
+                 <div>
+                  <p>2020-2022</p>
+                 <p><span class="titre">Baccalaureat scientifique serie S2</span> <br>
+                  Matiere dominante:Mathematique,Physique et decouverte des outils bureautique
+                  et internet</p>
+                  </div>
+                  <div>
+                  <p>2017-2019 </p>
+                  <p><span class="titre">Decouvertes </span> <br>
+                   Stage ,formation a la senelec et autres</p>
+                   </div>
+            
+
+        </div>
+        
+        <div class="section">
+            <h2>Experience Pofessionnelle</h2>
+                <div>
+                    <p>2023-2025 </p>
+                   <p><span class="titre">Developpeur Web stagiaire</span> <br>
+                    Creation de page web en html , css et javascript,participation d'un projet d'applicatio
+                    Configuration de routeurs et commutateurs cisco</p> 
+                </div>
+                <div>
+                     <p>2020-2022</p>
+                     <p><span class="titre">Assistant en Informatique</span> <br>
+                      Installation et maintenance des postes de travail,sauvegarde et restauration des donnees
+                      conception de sites personnelles pour une petite application 
+                      </p>
+                </div>
+                <div>
+                  <p>2017-2019</p>
+                  <p><span class="titre">Technicien et maintenance informatique </span> <br>
+                    Nettoyage de configuration des systemes d'exploitation,saisie et verification de donnees administratives
+                     Gestion de fichiers excel et archivage numerique</p>
+                </div>
+            
+
+
+        </div>
+        <div class="section">
+            <h2>Competences linguistiques</h2>
+              <div>
+                 <p><strong>Anglais:</strong> </p>
+                  <p>Niveau moyen ,capable de lire et de comprendre notamment dans les 
+                    domaines techniques et informatiques
+                  </p>
+              </div>
+              <div>
+                 <p><strong>Francais:</strong></p>
+                <p>Langue maternelle ,excellente maitrise a l'orale et a l'ecrit
+                    utilise quotidiennement dans un cadre professionnel et academique
+                </p>
+                </div>
+                <div>
+                <p><strong>Informatique</strong></p>
+                <p>Html,css,mysql,javascript,Excel,Power point,cisco,google work-space</p>
+                 </div>
+            
+
+
+        </div>
+        <div class="section">
+            <h2>Autres experiences et centre d'interet</h2>
+                      <div>
+                        <p>2024-2023</p>
+                        <p><span class="titre"> Assistant Developpeur Full Stack</span> <br>
+                         Gestion d'une base de donnee mysql pour le suivi des projets
+                         collaboration avec l'equipe design pour ameliorer l'interface utilisateur</p> 
+                      </div>
+                      <div>
+                        <p>2023-2022 <br></p>
+                        <p><span class="titre">Stagiaire en administration systeme et reseaux</span> <br>
+                         Maintenance des equipements informatiques ,Documentaion technique et assistance aux employes </p>
+                      </div>
+                      <div>  
+                        <p>Interet <br></p>
+                        <p><span class="titre">Centre d'interet - Profil informatique </span> <br>
+                        Veille sur la securite des reseaux et la protection des donnee
+                         Configuration et Optimisation des reseaux LAN/WAN </p>
+            
+                        </div>
+
+        </div>
+    
+    <form action="" method="post">
+        <p><strong>Veuillez remplir ce formulaire :</strong></p>
+        <fieldset>
+          <Legend>Formulaire de CV</Legend>  
+        <div class="form">
+           <label for="prenom">Veuillez entrez votre prenom:</label>
+           <input type="text" name="prenom" id="prenom" required maxlength="20"> <br>
+           <span id="prenom_manquant"></span>
+        </div>
+        <div class="form">
+           <label for="mail">Entrez votre e.mail:</label>
+           <input type="email" name="mail" id="mail" required> <br>
+        </div>
+        <div class="form">
+           <label for="telephone">Entrez votre numero de telephone:</label>
+           <input type="tel" name="tel" id="tel" required> <br>
+         </div>
+         </fieldset>
+         <div class="form">
+            <input type="submit" value="Envoyer" id="bouton_envoi">
+         </div>  
+    </form> 
+    </div>
+    <script>
+        var validation = document.getElementById('bouton_envoi');
+        var prenom = document.getElementById('prenom');
+        var prenom_m = document.getElementById('prenom_manquant'); 
+        validation.addEventListener('click',f_valid);
+
+        function f_valid(e){
+        if(prenom.validity.valueMissing){
+        e.preventDefault();
+        prenom_m.textContent = 'Prenom manquant';
+        prenom_m.style.color = 'blue';
+     }
+}
+    </script>
+</body>
+</html>

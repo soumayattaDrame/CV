@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.partie_gauche {
+    width: 100px;
+    height: 200px;
+    background-color: #2c3e50;
+    
+    padding: 30px 20px;
+    text-align: center;
+}
+hr {
+    border: 0;
+    height: 2px;
+    background-color: #e67e22;
+    margin: 10px 0 20px 0;
+}
+
+

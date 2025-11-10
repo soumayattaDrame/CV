@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link rel="stylesheet" href="../css/page.css">
+       <script src="../javascript/page.js"></script>
+</head>
+<body>
+    
+    <div class="contenu">
+        <div class="partie_gauche">
+            <div class="Profil">
+                <div >
+                <img class="image" src="../image/ma photo.jpg" alt="ma photo" width="200px" height="150px">
+                </div>
+                <h1>Soumayatta Dramé <span>Etudiante</span></h1>
+            </div>
+             <div class="contact">
+               <h2>Mes contacts</h2>
+               <hr>
+                <p>📞Telephone:<a  href="https://wa.me/221771448173" target="_blank">Mon numero</a></p>
+                 <p>📧Email: <a href="mailto:soumayatta.drame@univ-thies.sn" >soumayatta.drame@univ-thies.sn</a></p>
+             </div>
+             <div>
+                <h2 class="titre">Competences linguistique</h2>
+                <hr>
+                 <ul>
+                    <li>Francais</li>
+                    <progress value="70" max="100"></progress>
+                    <li>Anglais</li>
+                    <progress value="50" max="100"></progress>
+                    <li>Wolof</li>
+                    <progress value="90" max="100"></progress>
+                 </ul>
+             </div>
+             <div class="section">
+                <h2>Formation</h2>
+                <hr>
+                 <div>
+                <p>2023-2025 </p>
+                <p><span class="titre">Licence en informatique</span> <br>
+                 Programme en C,Reseaux informatique,Bases de donnees,Developpement web</p> 
+                 </div>
+                 <div>
+                  <p>2020-2022</p>
+                 <p><span class="titre">Baccalaureat scientifique serie S2</span> <br>
+                  Matiere dominante:Mathematique,Physique et decouverte des outils bureautique
+                  et internet</p>
+                  </div>
+                  <div>
+                  <p>2017-2019 </p>
+                  <p><span class="titre">Decouvertes </span> <br>
+                   Stage ,formation a la senelec et autres</p>
+                  </div>
+        </div>
+        </div>
+            
+        <div class="partie_droite">
+               <div class="infos_personnelle">
+                        <h2>A propos de moi</h2>
+                        <hr>
+                       <p>
+                         Etudiante en licence 2 informatique a l'universite <strong> IBA DER THIAM</strong> DE THIES, <br>
+                         Je suis a la recherche d'un poste a temps partiel a combiner avec mes etudes . <br>
+                         C'est avec beaucoup d'enthousiasme que je me permet de postuler dans votre entreprise aujourd'hui .<br>
+              
+                       </p>
+                        <br>
+               </div>
+        
+        <div class="section">
+            <h2>Experience Pofessionnelle</h2>
+               <hr>
+                <div>
+                    <p>2023-2025 </p>
+                   <p><span class="titre">Developpeur Web stagiaire</span> <br>
+                    Creation de page web en html , css et javascript,participation d'un projet d'applicatio
+                    Configuration de routeurs et commutateurs cisco</p> 
+                </div>
+                <div>
+                     <p>2020-2022</p>
+                     <p><span class="titre">Assistant en Informatique</span> <br>
+                      Installation et maintenance des postes de travail,sauvegarde et restauration des donnees
+                      conception de sites personnelles pour une petite application 
+                      </p>
+                </div>
+                <div>
+                  <p>2017-2019</p>
+                  <p><span class="titre">Technicien et maintenance informatique </span> <br>
+                    Nettoyage de configuration des systemes d'exploitation,saisie et verification de donnees administratives
+                     Gestion de fichiers excel et archivage numerique</p>
+                </div>
+        </div>
+         <div class="section">
+            <h2>Autres experiences et centre d'interet</h2>
+            <hr>
+                      <div>
+                        <p>2024-2023</p>
+                        <p><span class="titre"> Assistant Developpeur Full Stack</span> <br>
+                         Gestion d'une base de donnee mysql pour le suivi des projets
+                         collaboration avec l'equipe design pour ameliorer l'interface utilisateur</p> 
+                      </div>
+                      <div>
+                        <p>2023-2022 <br></p>
+                        <p><span class="titre">Stagiaire en administration systeme et reseaux</span> <br>
+                         Maintenance des equipements informatiques ,Documentaion technique et assistance aux employes </p>
+                      </div>
+                      <div>  
+                        <p>Interet <br></p>
+                        <p><span class="titre">Centre d'interet - Profil informatique </span> <br>
+                        Veille sur la securite des reseaux et la protection des donnee
+                         Configuration et Optimisation des reseaux LAN/WAN </p>
+                        </div>
+        </div>
+        <form action="" method="post">
+        <p><strong>Veuillez remplir ce formulaire :</strong></p>
+        <fieldset>
+          <Legend>Formulaire de CV</Legend> 
+           
+           <label for="prenom">Veuillez entrez votre prenom:</label>
+           <input type="text" name="prenom" id="prenom" required maxlength="20"> 
+           <span id="prenom_manquant"></span> <br>
+           <label for="mail">Entrez votre e.mail:</label>
+           <input type="email" name="mail" id="mail" required> <br>
+           <label for="telephone">Entrez votre numero de telephone:</label>
+           <input type="tel" name="tel" id="tel" required> <br>
+         </fieldset>
+            <input type="submit" value="Envoyer" id="bouton_envoi">
+        </form>
+        </div>
+    </div>
+    <script>
+        var validation = document.getElementById('bouton_envoi');
+        var prenom = document.getElementById('prenom');
+        var prenom_m = document.getElementById('prenom_manquant'); 
+        validation.addEventListener('click',f_valid);
+
+        function f_valid(e){
+        if(prenom.validity.valueMissing){
+        e.preventDefault();
+        prenom_m.textContent = 'Prenom manquant';
+        prenom_m.style.color = 'blue';
+     }
+}
+    </script>
+
+
+</body>
+</html>
